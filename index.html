@@ -1,1 +1,286 @@
-<!DOCTYPE html>.
+
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Algumas coisas merecem ser lembradas</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@300;400;500&family=Playfair+Display:wght@400;500;600&display=swap" rel="stylesheet">
+
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    html {
+      scroll-behavior: smooth;
+    }
+
+    body {
+      background: #f8f5f0;
+      color: #49413d;
+      font-family: 'DM Sans', sans-serif;
+      font-weight: 300;
+      line-height: 1.8;
+    }
+
+    .container {
+      width: min(100% - 40px, 760px);
+      margin: auto;
+    }
+
+    header {
+      min-height: 75vh;
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      align-items: center;
+      text-align: center;
+      padding: 80px 20px;
+      animation: aparecer 1.5s ease;
+    }
+
+    .detalhe {
+      color: #b58e7d;
+      font-size: 13px;
+      letter-spacing: 5px;
+      text-transform: uppercase;
+      margin-bottom: 28px;
+    }
+
+    h1 {
+      font-family: 'Playfair Display', serif;
+      font-size: clamp(36px, 7vw, 58px);
+      line-height: 1.2;
+      font-weight: 400;
+      max-width: 650px;
+      color: #55443e;
+    }
+
+    .subtitulo {
+      margin-top: 25px;
+      max-width: 480px;
+      font-size: 16px;
+      color: #82746d;
+    }
+
+    .coracao {
+      margin-top: 35px;
+      color: #bd9185;
+      font-size: 22px;
+    }
+
+    section {
+      padding: 65px 0;
+    }
+
+    .fotos {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 18px;
+      align-items: center;
+    }
+
+    .foto {
+      width: 100%;
+      height: 340px;
+      object-fit: cover;
+      border-radius: 5px;
+      box-shadow: 0 12px 35px rgba(65, 45, 35, 0.10);
+      transition: transform .5s ease;
+    }
+
+    .foto:hover {
+      transform: translateY(-5px);
+    }
+
+    .legenda {
+      text-align: center;
+      font-family: 'Playfair Display', serif;
+      color: #9b8074;
+      font-size: 17px;
+      margin-top: 25px;
+      font-style: italic;
+    }
+
+    .carta {
+      background: #fffdf9;
+      padding: clamp(28px, 7vw, 65px);
+      border-radius: 5px;
+      box-shadow: 0 15px 50px rgba(65, 45, 35, 0.05);
+      margin: 30px auto;
+    }
+
+    .carta h2 {
+      font-family: 'Playfair Display', serif;
+      font-size: 32px;
+      font-weight: 400;
+      color: #70564c;
+      text-align: center;
+      margin-bottom: 35px;
+    }
+
+    .carta p {
+      font-size: 16px;
+      margin-bottom: 20px;
+      color: #655953;
+    }
+
+    .final {
+      text-align: center;
+      padding: 75px 20px 100px;
+    }
+
+    .final p {
+      font-family: 'Playfair Display', serif;
+      font-size: 23px;
+      color: #80685e;
+      font-style: italic;
+    }
+
+    .linha {
+      width: 45px;
+      height: 1px;
+      background: #c4a397;
+      margin: 25px auto;
+    }
+
+    footer {
+      text-align: center;
+      padding: 25px;
+      color: #a5968d;
+      font-size: 12px;
+      letter-spacing: 1px;
+    }
+
+    @keyframes aparecer {
+      from {
+        opacity: 0;
+        transform: translateY(18px);
+      }
+      to {
+        opacity: 1;
+        transform: translateY(0);
+      }
+    }
+
+    @media (max-width: 600px) {
+      header {
+        min-height: 65vh;
+      }
+
+      .fotos {
+        grid-template-columns: 1fr;
+        gap: 25px;
+      }
+
+      .foto {
+        height: auto;
+        max-height: 480px;
+      }
+
+      section {
+        padding: 40px 0;
+      }
+    }
+  </style>
+</head>
+
+<body>
+
+  <header>
+    <div class="detalhe">Com carinho</div>
+
+    <h1>Algumas coisas merecem ser lembradas.</h1>
+
+    <p class="subtitulo">
+      Não sei exatamente como começar, então decidi começar sendo sincero.
+    </p>
+
+    <div class="coracao">♡</div>
+  </header>
+
+  <main class="container">
+
+    <section>
+      <div class="fotos">
+        <img
+          class="foto"
+          src="IMG_7138.jpeg"
+          alt="Uma lembrança nossa"
+        >
+
+        <img
+          class="foto"
+          src="IMG_6595_SnapseedCopy.jpeg"
+          alt="Mais uma lembrança nossa"
+        >
+      </div>
+
+      <p class="legenda">
+        Algumas lembranças continuam especiais.
+      </p>
+    </section>
+
+    <section>
+      <article class="carta">
+        <h2>Uma coisa que eu queria te dizer</h2>
+
+        <p>Eu ainda te amo. E não tenho vergonha de dizer isso.</p>
+
+        <p>
+          Não estou te dizendo isso para que você mude de ideia,
+          para que volte atrás ou para que me dê alguma resposta.
+          É simplesmente o que sinto.
+        </p>
+
+        <p>
+          Sei que nem tudo foi perfeito, sei dos meus erros e sei
+          que algumas coisas deixaram marcas. Mas também sei o
+          quanto você é importante para mim.
+        </p>
+
+        <p>
+          Guardo com muito carinho nossas lembranças, nossas
+          conversas, nossas risadas e até as pequenas coisas que
+          talvez parecessem insignificantes na época.
+        </p>
+
+        <p>
+          Não sei o que o futuro reserva para nós, mas sei que,
+          independentemente de qualquer coisa, sou grato por ter
+          vivido tudo isso com você.
+        </p>
+
+        <p>
+          E se existe algo que eu gostaria que você soubesse,
+          é que meu carinho por você continua aqui.
+        </p>
+
+        <p>Sem pressa, sem cobrança. Apenas com sinceridade.</p>
+      </article>
+    </section>
+
+    <section class="final">
+      <div class="linha"></div>
+
+      <p>Era só isso que eu queria compartilhar.</p>
+      <p>Se cuida.</p>
+
+      <div class="coracao">♡</div>
+    </section>
+
+  </main>
+
+  <footer>
+    Feito com carinho.
+  </footer>
+
+</body>
+</html>
+
